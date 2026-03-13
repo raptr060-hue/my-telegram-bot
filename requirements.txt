@@ -1,0 +1,4 @@
+python-telegram-bot==22.6.*   # yoki eng yangi v22.x
+pillow>=10.0.0
+imageio>=2.35.0
+imageio-ffmpeg  # agar GIF uchun kerak bo'lsa (ba'zida talab qilinadi)
